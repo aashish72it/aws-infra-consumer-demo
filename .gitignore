@@ -1,3 +1,13 @@
+# terraform
+
+tf_module_usage/.terraform/
+tf_module_usage/.terraform.*
+tf_module_usage/terraform*
+
+tf_and_policy_usage/.terraform/
+tf_and_policy_usage/.terraform.*
+tf_and_policy_usage/terraform*
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
